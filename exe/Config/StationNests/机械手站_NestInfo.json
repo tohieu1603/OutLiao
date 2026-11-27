@@ -1,0 +1,1 @@
+{"m_stationName":"机械手站","m_ownNests":[{"m_nestID":"结果","ownProduct":null,"state":0,"station":"机械手站","CarrierID":null,"TrayID":null,"FixtureID":null}],"m_Carriers":[],"m_Magazines":[],"m_Fixtures":[],"ProduceRunStep":"等待载台可取料信号","StationName":"机械手站"}

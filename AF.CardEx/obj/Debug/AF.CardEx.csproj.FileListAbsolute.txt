@@ -1,0 +1,236 @@
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.CardEx.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.CardEx.pdb
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Card.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Common.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Data.Language.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Data.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\System.Data.SQLite.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Data.Permission.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\NLog.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\Newtonsoft.Json.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\EPPlus.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\EPPlus.Interfaces.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Card.pdb
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Card.xml
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Common.pdb
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Common.xml
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Data.pdb
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Data.xml
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\AF.Data.dll.config
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\System.Data.SQLite.xml
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\NLog.xml
+E:\Projects\git new\release\autoframe_release\AF.CardEx\bin\Debug\EPPlus.xml
+E:\Projects\git new\release\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+E:\Projects\git new\release\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+E:\Projects\git new\release\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.dll
+E:\Projects\git new\release\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.pdb
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.CardEx.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.CardEx.pdb
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Card.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Common.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Data.Language.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Data.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\System.Data.SQLite.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Data.Permission.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\NLog.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\Newtonsoft.Json.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\EPPlus.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\EPPlus.Interfaces.dll
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Card.pdb
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Card.xml
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Common.pdb
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Common.xml
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Data.pdb
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Data.xml
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\AF.Data.dll.config
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\System.Data.SQLite.xml
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\NLog.xml
+E:\Projects\git new\autoframe2\AF.CardEx\bin\Debug\EPPlus.xml
+E:\Projects\git new\autoframe2\exe\AF.CardEx.xml
+E:\Projects\git new\autoframe2\exe\AF.CardEx.dll
+E:\Projects\git new\autoframe2\exe\AF.CardEx.pdb
+E:\Projects\git new\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csprojAssemblyReference.cache
+E:\Projects\git new\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+E:\Projects\git new\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+E:\Projects\git new\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.dll
+E:\Projects\git new\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.pdb
+E:\框架新建\源码\20260313-1\autoframe2\exe\AF.CardEx.xml
+E:\框架新建\源码\20260313-1\autoframe2\exe\AF.CardEx.dll
+E:\框架新建\源码\20260313-1\autoframe2\exe\AF.CardEx.pdb
+E:\框架新建\源码\20260313-1\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+E:\框架新建\源码\20260313-1\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+E:\框架新建\源码\20260313-1\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+E:\框架新建\源码\20260313-1\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.dll
+E:\框架新建\源码\20260313-1\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.pdb
+E:\Projects\新框架\autoframe2\exe\AF.CardEx.xml
+E:\Projects\新框架\autoframe2\exe\AF.CardEx.dll
+E:\Projects\新框架\autoframe2\exe\AF.CardEx.pdb
+E:\Projects\新框架\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+E:\Projects\新框架\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+E:\Projects\新框架\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+E:\Projects\新框架\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.dll
+E:\Projects\新框架\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.pdb
+E:\框架新建\源码\20260331\autoframe2\exe\AF.CardEx.xml
+E:\框架新建\源码\20260331\autoframe2\exe\AF.CardEx.dll
+E:\框架新建\源码\20260331\autoframe2\exe\AF.CardEx.pdb
+E:\框架新建\源码\20260331\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+E:\框架新建\源码\20260331\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+E:\框架新建\源码\20260331\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+E:\框架新建\源码\20260331\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.dll
+E:\框架新建\源码\20260331\autoframe2\AF.CardEx\obj\Debug\AF.CardEx.pdb
+E:\框架新建\框架\autoframe_release\exe\AF.CardEx.xml
+E:\框架新建\框架\autoframe_release\exe\AF.CardEx.dll
+E:\框架新建\框架\autoframe_release\exe\AF.CardEx.pdb
+E:\框架新建\框架\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+E:\框架新建\框架\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+E:\框架新建\框架\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+E:\框架新建\框架\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.dll
+E:\框架新建\框架\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.pdb
+E:\Frame\Latest_release\exe\AF.CardEx.xml
+E:\Frame\Latest_release\exe\AF.CardEx.dll
+E:\Frame\Latest_release\exe\AF.CardEx.pdb
+E:\Frame\Latest_release\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+E:\Frame\Latest_release\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+E:\Frame\Latest_release\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+E:\Frame\Latest_release\AF.CardEx\obj\Debug\AF.CardEx.dll
+E:\Frame\Latest_release\AF.CardEx\obj\Debug\AF.CardEx.pdb
+E:\Projects\git new\release\autoframe_release\exe\AF.CardEx.xml
+E:\Projects\git new\release\autoframe_release\exe\AF.CardEx.dll
+E:\Projects\git new\release\autoframe_release\exe\AF.CardEx.pdb
+E:\Projects\git new\release\autoframe_release\AF.CardEx\obj\Debug\AF.CardEx.csprojAssemblyReference.cache
+E:\Projects\git new\release\autoframe_release - 排片上料站\exe\AF.CardEx.xml
+E:\Projects\git new\release\autoframe_release - 排片上料站\exe\AF.CardEx.dll
+E:\Projects\git new\release\autoframe_release - 排片上料站\exe\AF.CardEx.pdb
+E:\Projects\git new\release\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+E:\Projects\git new\release\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+E:\Projects\git new\release\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.dll
+E:\Projects\git new\release\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.pdb
+E:\Projects\git new\release\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csprojAssemblyReference.cache
+C:\Users\user.DESKTOP-SKO831T\Desktop\autoframe_release - 排片上料站\exe\AF.CardEx.xml
+C:\Users\user.DESKTOP-SKO831T\Desktop\autoframe_release - 排片上料站\exe\AF.CardEx.dll
+C:\Users\user.DESKTOP-SKO831T\Desktop\autoframe_release - 排片上料站\exe\AF.CardEx.pdb
+C:\Users\user.DESKTOP-SKO831T\Desktop\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+C:\Users\user.DESKTOP-SKO831T\Desktop\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+C:\Users\user.DESKTOP-SKO831T\Desktop\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+C:\Users\user.DESKTOP-SKO831T\Desktop\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.dll
+C:\Users\user.DESKTOP-SKO831T\Desktop\autoframe_release - 排片上料站\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\排片上料站\exe\AF.CardEx.xml
+D:\排片上料站\exe\AF.CardEx.dll
+D:\排片上料站\exe\AF.CardEx.pdb
+D:\排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\排片上料站\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\排片上料站\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\排片上料站\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用）\exe\AF.CardEx.xml
+D:\上位机\排片下料站(当前使用）\exe\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用）\exe\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用）\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用）\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用）\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用） - 副本\exe\AF.CardEx.xml
+D:\上位机\排片下料站(当前使用） - 副本\exe\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用） - 副本\exe\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\exe\AF.CardEx.xml
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\exe\AF.CardEx.dll
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\exe\AF.CardEx.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csprojAssemblyReference.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.pdb
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\exe\AF.CardEx.xml
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\exe\AF.CardEx.dll
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\exe\AF.CardEx.pdb
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.dll
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\exe\AF.CardEx.xml
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\exe\AF.CardEx.dll
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\exe\AF.CardEx.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\AF.CardEx\obj\Debug\AF.CardEx.csprojAssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 0723\exe\AF.CardEx.xml
+D:\上位机\排片下料站(当前使用） - 0723\exe\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用） - 0723\exe\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用） - 0723\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 0723\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用） - 0723\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 0723\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用） - 0723\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\exe\AF.CardEx.xml
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\exe\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\exe\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用） - 0727\exe\AF.CardEx.xml
+D:\上位机\排片下料站(当前使用） - 0727\exe\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用） - 0727\exe\AF.CardEx.pdb
+D:\上位机\排片下料站(当前使用） - 0727\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 0727\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用） - 0727\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 0727\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站(当前使用） - 0727\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站0824(清料按钮）\exe\AF.CardEx.xml
+D:\上位机\排片下料站0824(清料按钮）\exe\AF.CardEx.dll
+D:\上位机\排片下料站0824(清料按钮）\exe\AF.CardEx.pdb
+D:\上位机\排片下料站0824(清料按钮）\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0824(清料按钮）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0824(清料按钮）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站0824(清料按钮）\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站0824(清料按钮）\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站0827(示教流程）\exe\AF.CardEx.xml
+D:\上位机\排片下料站0827(示教流程）\exe\AF.CardEx.dll
+D:\上位机\排片下料站0827(示教流程）\exe\AF.CardEx.pdb
+D:\上位机\排片下料站0827(示教流程）\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0827(示教流程）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0827(示教流程）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站0827(示教流程）\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站0827(示教流程）\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站0831(玻璃取料）\exe\AF.CardEx.xml
+D:\上位机\排片下料站0831(玻璃取料）\exe\AF.CardEx.dll
+D:\上位机\排片下料站0831(玻璃取料）\exe\AF.CardEx.pdb
+D:\上位机\排片下料站0831(玻璃取料）\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0831(玻璃取料）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0831(玻璃取料）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站0831(玻璃取料）\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站0831(玻璃取料）\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站0914(计数）\exe\AF.CardEx.xml
+D:\上位机\排片下料站0914(计数）\exe\AF.CardEx.dll
+D:\上位机\排片下料站0914(计数）\exe\AF.CardEx.pdb
+D:\上位机\排片下料站0914(计数）\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0914(计数）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0914(计数）\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站0914(计数）\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站0914(计数）\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站0923(2次取料)\exe\AF.CardEx.xml
+D:\上位机\排片下料站0923(2次取料)\exe\AF.CardEx.dll
+D:\上位机\排片下料站0923(2次取料)\exe\AF.CardEx.pdb
+D:\上位机\排片下料站0923(2次取料)\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0923(2次取料)\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0923(2次取料)\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站0923(2次取料)\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站0923(2次取料)\AF.CardEx\obj\Debug\AF.CardEx.pdb
+D:\上位机\排片下料站0925(清洗篮缓存)\exe\AF.CardEx.xml
+D:\上位机\排片下料站0925(清洗篮缓存)\exe\AF.CardEx.dll
+D:\上位机\排片下料站0925(清洗篮缓存)\exe\AF.CardEx.pdb
+D:\上位机\排片下料站0925(清洗篮缓存)\AF.CardEx\obj\Debug\AF.CardEx.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0925(清洗篮缓存)\AF.CardEx\obj\Debug\AF.CardEx.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0925(清洗篮缓存)\AF.CardEx\obj\Debug\AF.CardEx.csproj.CopyComplete
+D:\上位机\排片下料站0925(清洗篮缓存)\AF.CardEx\obj\Debug\AF.CardEx.dll
+D:\上位机\排片下料站0925(清洗篮缓存)\AF.CardEx\obj\Debug\AF.CardEx.pdb

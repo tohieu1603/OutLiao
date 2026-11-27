@@ -1,0 +1,279 @@
+E:\Projects\git new\release\autoframe_release\exe\AutoFrame.exe.config
+E:\Projects\git new\release\autoframe_release\exe\AutoFrame.xml
+E:\Projects\git new\release\autoframe_release\exe\AutoFrame.exe
+E:\Projects\git new\release\autoframe_release\exe\AutoFrame.pdb
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\Autoframe.csprojAssemblyReference.cache
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\AutoFrame.exe.config
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\AutoFrame.exe
+E:\Projects\git new\release\autoframe_release\Autoframe\obj\Debug\AutoFrame.pdb
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\项目资料\autoframe_release-main\autoframe_release\Autoframe\obj\Debug\AutoFrame.exe
+D:\项目资料\排片下料站\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\项目资料\排片下料站\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\项目资料\排片下料站\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\项目资料\排片下料站\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\项目资料\排片下料站\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\项目资料\排片下料站\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\项目资料\排片下料站\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\项目资料\排片下料站\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\项目资料\排片下料站\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\项目资料\排片下料站\Autoframe\obj\Debug\AutoFrame.exe
+D:\项目资料\排片下料站\exe\AutoFrame.exe.config
+D:\项目资料\排片下料站\exe\AutoFrame.xml
+D:\项目资料\排片下料站\exe\AutoFrame.exe
+D:\项目资料\排片下料站\exe\AutoFrame.pdb
+D:\项目资料\排片下料站\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\项目资料\排片下料站\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站(）\exe\AutoFrame.exe.config
+D:\上位机\排片下料站(）\exe\AutoFrame.xml
+D:\上位机\排片下料站(）\exe\AutoFrame.exe
+D:\上位机\排片下料站(）\exe\AutoFrame.pdb
+D:\上位机\排片下料站(）\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用）\exe\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用）\exe\AutoFrame.xml
+D:\上位机\排片下料站(当前使用）\exe\AutoFrame.exe
+D:\上位机\排片下料站(当前使用）\exe\AutoFrame.pdb
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站(当前使用）\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站(当前使用） - 副本\exe\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用） - 副本\exe\AutoFrame.xml
+D:\上位机\排片下料站(当前使用） - 副本\exe\AutoFrame.exe
+D:\上位机\排片下料站(当前使用） - 副本\exe\AutoFrame.pdb
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\exe\AutoFrame.exe.config
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\exe\AutoFrame.xml
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\exe\AutoFrame.exe
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\exe\AutoFrame.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csprojAssemblyReference.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.exe
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.pdb
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\exe\AutoFrame.exe.config
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\exe\AutoFrame.xml
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\exe\AutoFrame.exe
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\exe\AutoFrame.pdb
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.exe.config
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.exe
+C:\Users\user.DESKTOP-DE7OGAR\Desktop\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csprojAssemblyReference.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.exe
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\AutoFrame.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\exe\AutoFrame.exe.config
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\exe\AutoFrame.xml
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\exe\AutoFrame.exe
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\exe\AutoFrame.pdb
+D:\Users\Joseph\Desktop\排片下料站(当前使用） - 副本000\排片下料站(当前使用） - 副本\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站(当前使用） - 0723\exe\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用） - 0723\exe\AutoFrame.xml
+D:\上位机\排片下料站(当前使用） - 0723\exe\AutoFrame.exe
+D:\上位机\排片下料站(当前使用） - 0723\exe\AutoFrame.pdb
+D:\上位机\排片下料站(当前使用） - 0723\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\exe\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\exe\AutoFrame.xml
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\exe\AutoFrame.exe
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\exe\AutoFrame.pdb
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站(当前使用） - 0723 - 副本\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站(当前使用） - 0727\exe\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用） - 0727\exe\AutoFrame.xml
+D:\上位机\排片下料站(当前使用） - 0727\exe\AutoFrame.exe
+D:\上位机\排片下料站(当前使用） - 0727\exe\AutoFrame.pdb
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站(当前使用） - 0727\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站0824(清料按钮）\exe\AutoFrame.exe.config
+D:\上位机\排片下料站0824(清料按钮）\exe\AutoFrame.xml
+D:\上位机\排片下料站0824(清料按钮）\exe\AutoFrame.exe
+D:\上位机\排片下料站0824(清料按钮）\exe\AutoFrame.pdb
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站0824(清料按钮）\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站0827(示教流程）\exe\AutoFrame.exe.config
+D:\上位机\排片下料站0827(示教流程）\exe\AutoFrame.xml
+D:\上位机\排片下料站0827(示教流程）\exe\AutoFrame.exe
+D:\上位机\排片下料站0827(示教流程）\exe\AutoFrame.pdb
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站0827(示教流程）\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站0831(玻璃取料）\exe\AutoFrame.exe.config
+D:\上位机\排片下料站0831(玻璃取料）\exe\AutoFrame.xml
+D:\上位机\排片下料站0831(玻璃取料）\exe\AutoFrame.exe
+D:\上位机\排片下料站0831(玻璃取料）\exe\AutoFrame.pdb
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站0831(玻璃取料）\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站0914(计数）\exe\AutoFrame.exe.config
+D:\上位机\排片下料站0914(计数）\exe\AutoFrame.xml
+D:\上位机\排片下料站0914(计数）\exe\AutoFrame.exe
+D:\上位机\排片下料站0914(计数）\exe\AutoFrame.pdb
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站0914(计数）\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站0923(2次取料)\exe\AutoFrame.exe.config
+D:\上位机\排片下料站0923(2次取料)\exe\AutoFrame.xml
+D:\上位机\排片下料站0923(2次取料)\exe\AutoFrame.exe
+D:\上位机\排片下料站0923(2次取料)\exe\AutoFrame.pdb
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站0923(2次取料)\Autoframe\obj\Debug\AutoFrame.pdb
+D:\上位机\排片下料站0925(清洗篮缓存)\exe\AutoFrame.exe.config
+D:\上位机\排片下料站0925(清洗篮缓存)\exe\AutoFrame.xml
+D:\上位机\排片下料站0925(清洗篮缓存)\exe\AutoFrame.exe
+D:\上位机\排片下料站0925(清洗篮缓存)\exe\AutoFrame.pdb
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\Autoframe.csproj.AssemblyReference.cache
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\Autoframe.csproj.SuggestedBindingRedirects.cache
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\AutoFrame.exe.config
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\Autoframe.UI.Form_Auto.resources
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\Autoframe.UI.Form_Main.resources
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\AutoFrame.Properties.Resources.resources
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\Autoframe.UI.Form_Test.resources
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\Autoframe.csproj.GenerateResource.cache
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\Autoframe.csproj.CoreCompileInputs.cache
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\Autoframe.csproj.CopyComplete
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\AutoFrame.exe
+D:\上位机\排片下料站0925(清洗篮缓存)\Autoframe\obj\Debug\AutoFrame.pdb

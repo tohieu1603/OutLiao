@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PointCfg>
+  <复检站>
+    <Point name="拍照点1" />
+    <Point name="拍照点2" />
+  </复检站>
+  <下料站>
+    <Point name="取料点1" />
+    <Point name="取料点2" />
+    <Point name="放料点" />
+  </下料站>
+  <搬运工站>
+    <Point name="待机位" a1="0" a2="0" a3="0" />
+    <Point name="取盖子位" a1="0" a2="0" a3="0" />
+    <Point name="取篮子位" a1="0" a2="0" a3="0" />
+    <Point name="放盖子位" a1="0" a2="0" a3="0" />
+    <Point name="放篮子位" a1="0" a2="0" a3="0" />
+    <Point name="左移载平台取放位" a1="0" a2="0" a3="0" />
+    <Point name="右移载平台取放位" a1="0" a2="0" a3="0" />
+    <Point name="盖子放置左平台位" a1="0" a2="0" a3="0" />
+    <Point name="盖子放置右平台位" a1="0" a2="0" a3="0" />
+  </搬运工站>
+  <左载台组装>
+    <Point name="取放料位" a4="0" a6="0" />
+    <Point name="拍Mark1位" a4="0" a6="0" />
+    <Point name="拍Mark2位" a4="0" a6="0" />
+    <Point name="左拍照位" a4="0" a6="0" />
+    <Point name="右拍照位" a4="0" a6="0" />
+    <Point name="左移载工作位" a4="0" a6="0" />
+  </左载台组装>
+  <右载台组装>
+    <Point name="取放料位" a5="0" />
+    <Point name="拍Mark1位" a5="0" />
+    <Point name="拍Mark2位" a5="0" />
+    <Point name="右拍照位" a5="0" />
+    <Point name="右移载工作位" a5="0" />
+  </右载台组装>
+</PointCfg>
